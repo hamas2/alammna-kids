@@ -1,0 +1,6 @@
+{
+  "name": "Alammna Kids",
+  "description": "تطبيق Alammna Kids لمشاهدة وتحميل مسلسلات وأفلام الكرتون والأنمي العربي بسرعة فائقة وتجربة آمنة للأطفال على الهاتف و Android TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

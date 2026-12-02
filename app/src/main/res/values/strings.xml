@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Alammna Kids</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_series">المسلسلات</string>
+    <string name="nav_movies">الأفلام</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_my_list">قائمتي</string>
+    <string name="watch_now">شاهد الآن</string>
+    <string name="continue_watching">متابعة المشاهدة</string>
+    <string name="new_episodes">حلقات جديدة</string>
+    <string name="new_series">مسلسلات جديدة</string>
+    <string name="new_movies">أفلام جديدة</string>
+    <string name="all_series">الكل</string>
+    <string name="episodes_count">عدد الحلقات: %1$d</string>
+    <string name="add_to_favorites">إضافة للمفضلة</string>
+    <string name="remove_from_favorites">في المفضلة</string>
+    <string name="download_offline">تحميل للمشاهدة بدون إنترنت</string>
+    <string name="downloaded_ready">محمّل أوفلاين</string>
+    <string name="downloading_progress">جاري التحميل %1$d%%</string>
+    <string name="search_hint">ابحث عن مسلسل أو فيلم كرتون...</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="network_error">تعذر الاتصال بالخادم، تحقق من الإنترنت وحاول مجدداً</string>
+    <string name="kid_lock_on">تم تفعيل قفل الأطفال</string>
+    <string name="kid_lock_off">تم إلغاء قفل الأطفال</string>
+    <string name="unlock_screen">اضغط مرتين لإلغاء القفل</string>
+    <string name="episodes_drawer">الحلقات</string>
+    <string name="resize_fit">ملاءمة</string>
+    <string name="resize_fill">ملء الشاشة</string>
+    <string name="resize_zoom">تكبير</string>
+    <string name="download_channel_name">تنزيلات Alammna Kids</string>
+    <string name="download_channel_desc">إشعارات تقدم تحميل حلقات وأفلام الكرتون</string>
+    <string name="empty_favorites">قائمتك فارغة حالياً! أضف مسلسلاتك وأفلامك المفضلة هنا.</string>
+    <string name="empty_downloads">لا توجد فيديوهات محمّلة بعد. يمكنك تحميل أي فيلم أو حلقة للمشاهدة بدون إنترنت.</string>
+    <string name="empty_search">اكتب اسم المسلسل أو الفيلم للبحث الفوري</string>
+    <string name="no_results">لم نجد نتائج مطابقة، جرب كلمة بحث أخرى</string>
+    <string name="offline_badge">أوفلاين</string>
+</resources>
